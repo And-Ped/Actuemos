@@ -1,0 +1,1 @@
+Abre index.html con Live Server. Conserva tus carpetas originales imagenes y videos junto a los tres archivos. El fondo usa imagenes/hero.jpg; el video usa videos/proyecto1.mp4. Los nombres originales de las cuatro imágenes se mantienen. Completa contacto y videos al inicio de index.js. Los medios originales no están incluidos.
